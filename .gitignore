@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs / runtime
+*.log
+
+# Calibration & capture outputs (keep repo clean)
+captures/
+calibration_data/
+outputs/
+
+# Local config overrides
+config.local.py
